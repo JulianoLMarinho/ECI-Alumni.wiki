@@ -1,1 +1,3 @@
-Welcome to the ECI-Alumni wiki!
+# Welcome to the ECI-Alumni wiki
+
+* [Artifacts Templates](Artifacts-Templates.md)
