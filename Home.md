@@ -3,6 +3,6 @@
 * [Templates de Artefatos](Artifacts-Templates.md) - Templates obtidos pelo "Prisma-sandbos-project"
 
 
-##Artefatos
+## Artefatos
 1. Documento de Visão
 2. Documento de Casos de Uso
