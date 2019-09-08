@@ -1,6 +1,6 @@
 # Bem-vindo ao Wiki do ECI-Alumni
 
-* [Templates de Artefatos](Artifacts-Templates.md) - Templates obtidos pelo "Prisma-sandbox-project"
+* [Templates de Artefatos](Artifacts-Templates) - Templates obtidos pelo "Prisma-sandbox-project"
 
 
 ## Artefatos
