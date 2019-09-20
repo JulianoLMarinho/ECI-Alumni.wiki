@@ -5,5 +5,5 @@
 
 ## Artefatos
 1. [Primeiro Esboço da Ideia](esboco_eci_alumni2.jpg)
-2. Documento de Visão
+2. [Documento de Visão](Documento_de_Visao)
 3. Documento de Casos de Uso
