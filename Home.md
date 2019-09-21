@@ -9,4 +9,4 @@
 3. Documento de Casos de Uso
 
 ## Relatórios de reunião
-1. [Reunião  20/09/2019]()
+1. [Reunião - 20 de Setembro](https://github.com/JulianoLMarinho/ECI-Alumni/wiki/Relat%C3%B3rio-de-Reuni%C3%A3o-20-de-Setembro)
