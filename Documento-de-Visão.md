@@ -1,6 +1,3 @@
-# Documento de Visão
-
-
 1. **Introdução**
 
     O projeto ECI Alumni surge a partir da necessidade de um contato maior entre ex-alunos do curso de Engenharia de Computação e Informação da UFRJ. Com o ECI Alumni, os usuários (ex-alunos) poderão trocar experiências ou promover encontros de turmas de forma fácil e descomplicada. Além disso, alunos atuais poderão conhecer mais o que a carreia pós ECI espera.
