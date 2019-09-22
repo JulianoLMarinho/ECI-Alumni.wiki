@@ -131,29 +131,29 @@
 
     >6.1. **Básico**
 
-    1. Usuário entra no ECI-Alumni
-    2. Usuário vai na aba de Mural
-    3. Usuário clica em "Nova Postagem"
-    4. Usuário escreve uma nova postagem
-    5. Usuário salva nova postagem
+        1. Usuário entra no ECI-Alumni
+        2. Usuário vai na aba de Mural
+        3. Usuário clica em "Nova Postagem"
+        4. Usuário escreve uma nova postagem
+        5. Usuário salva nova postagem
 
     >6.2. **Alternativo**
 
-    1. Usuário entra no ECI-Alumni
-    2. Usuário vai na aba de Mural
-    3. Usuário clica em "Nova Postagem"
-    4. Usuário escreve uma nova postagem
-    5. Usuário cancela nova postagem
-    6. Postagem é deletada e usuário volta para o Mural
+        1. Usuário entra no ECI-Alumni
+        2. Usuário vai na aba de Mural
+        3. Usuário clica em "Nova Postagem"
+        4. Usuário escreve uma nova postagem
+        5. Usuário cancela nova postagem
+        6. Postagem é deletada e usuário volta para o Mural
 
     >6.3. **Exceção**
 
-    1. Usuário entra no ECI-Alumni
-    2. Usuário vai na aba de Mural
-    3. Usuário clica em "Nova Postagem"
-    4. Usuário escreve uma nova postagem
-    5. Usuário salva nova postagem
-    6. Usuário recebe um erro informando que não possível salvar a postagem por algum erro no sistema
+        1. Usuário entra no ECI-Alumni
+        2. Usuário vai na aba de Mural
+        3. Usuário clica em "Nova Postagem"
+        4. Usuário escreve uma nova postagem
+        5. Usuário salva nova postagem
+        6. Usuário recebe um erro informando que não possível salvar a postagem por algum erro no sistema
 
 
 
@@ -183,6 +183,6 @@
 
     >6.1. **Básico**
 
-    1. Usuário entra no ECI-Alumni
-    2. Usuário vaina aba de Mural
-    3. Usuário visualiza as postagens existentes
+        1. Usuário entra no ECI-Alumni
+        2. Usuário vaina aba de Mural
+        3. Usuário visualiza as postagens existentes
