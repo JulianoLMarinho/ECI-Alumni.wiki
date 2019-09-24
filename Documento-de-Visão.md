@@ -6,7 +6,7 @@
 
     - **Descrição do Problema**
 
-        Alunos já graduados de ECI não mantém contato após o curso. Alunos que ainda estão na faculdade não conhecem pouco sobre as oportunidades após a graduação por não terem contato com os ex alunos.
+        Alunos já graduados de ECI não mantém contato após o curso. Alunos que ainda estão na faculdade conhecem pouco sobre as oportunidades após a graduação por não terem contato com os ex alunos.
 
 
     - **Perspectiva do Produto**
