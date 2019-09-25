@@ -26,26 +26,22 @@
     >6.1. **Básico**
 
         1. Usuário ainda não cadastrado entra no ECI-Alumni
-        2. Usuaário inicia uma nova inscrição
-        3. Usuário preenche o formulário com os dados pessoais
-        4. Usuário preenche o formulário com os dados profissionais
-        5. Usuário envia documento comprovando vínculo com ECI e comprovando que é Ex-Aluno
+        2. Usuário inicia uma nova inscrição [A1]
+        3. Usuário preenche o formulário com os dados pessoais [A1]
+        4. Usuário preenche o formulário com os dados profissionais [A1]
+        5. Usuário envia documento comprovando vínculo com ECI e comprovando que é Ex-Aluno [A1]
         6. Usuário confirma a inscrição
 
     >6.2. **Alternativo**
 
-        1. Usuário ainda não cadastrado entra no ECI-Alumni
-        2. Usuaário inicia uma nova inscrição
-        3. Usuário preenche o formulário com os dados pessoais
-        4. Usuário preenche o formulário com os dados profissionais
-        5. Usuário envia documento comprovando vínculo com ECI e comprovando que é Ex-Aluno
-        6. Usuário cancela a inscrição
-        7. Usuário volta para a tela inicial do ECI-Alumni sem ter efetuado o cadastro
+        1. [A1] Cancelar inscrição
+          1. Usuário seleciona a opção de cancelar a inscrição
+          2. Usuário é redirecionado para a tela inicial do ECI-Alumni sem ter efetuado o cadastro
 
     >6.3. **Exceção**
 
         1. Usuário ainda não cadastrado entra no ECI-Alumni
-        2. Usuaário inicia uma nova inscrição
+        2. Usuário inicia uma nova inscrição
         3. Usuário preenche o formulário com os dados pessoais
         4. Usuário preenche o formulário com os dados profissionais
         5. Usuário envia documento comprovando vínculo com ECI e comprovando que é Ex-Aluno
@@ -73,7 +69,7 @@
 
 5. **Pós-condições**
 
-    Usuário fará parte de um grupo
+    Usuário fará parte de um grupo, passando a receber e-mails sobre esse grupo
 
 6. **Fluxo**
 
@@ -82,18 +78,14 @@
         1. Usuário entra no ECI-Alumni
         2. Usuário vai na aba de Grupos
         3. Usuário clica em um dos grupos existentes
-        4. Usuário se inscreve no grupo
+        4. Usuário se inscreve no grupo [A1]
         5. Usuário confirma que quer fazer parte do grupo
-        6. Usuário passa a receber emails sobre esse grupo
 
     >6.2. **Alternativo**
 
-        1. Usuário entra no ECI-Alumni
-        2. Usuário vai na aba de Grupos
-        3. Usuário clica em um dos grupos existentes
-        4. Usuário se inscreve no grupo
-        5. Usuário não confirma que quer fazer parte do grupo
-        6. Usuário é redirecionado para tela de Grupos sem ter sido inscrito em nenhum grupo.
+        1. [A1] Não confirmação da inscrição
+          1. Usuário não confirma que quer fazer parte do grupo
+          2. Usuário é redirecionado para tela de Grupos sem ter sido inscrito em nenhum grupo.
 
     >6.3. **Exceção**
 
@@ -133,18 +125,15 @@
 
         1. Usuário entra no ECI-Alumni
         2. Usuário vai na aba de Mural
-        3. Usuário clica em "Nova Postagem"
-        4. Usuário escreve uma nova postagem
+        3. Usuário clica em "Nova Postagem" [A1]
+        4. Usuário escreve uma nova postagem [A1]
         5. Usuário salva nova postagem
 
     >6.2. **Alternativo**
 
-        1. Usuário entra no ECI-Alumni
-        2. Usuário vai na aba de Mural
-        3. Usuário clica em "Nova Postagem"
-        4. Usuário escreve uma nova postagem
-        5. Usuário cancela nova postagem
-        6. Postagem é deletada e usuário volta para o Mural
+        1. [A1] Cancelar postagem
+          1. Usuário cancela nova postagem
+          2. Postagem é deletada e usuário volta para o Mural
 
     >6.3. **Exceção**
 
@@ -184,5 +173,5 @@
     >6.1. **Básico**
 
         1. Usuário entra no ECI-Alumni
-        2. Usuário vaina aba de Mural
+        2. Usuário clica na aba de Mural
         3. Usuário visualiza as postagens existentes
