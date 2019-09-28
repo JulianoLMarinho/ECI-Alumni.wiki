@@ -41,17 +41,7 @@
 | Fluxo de Exceção | |
 | Pós-Condições |Usuário fará parte de um grupo, passando a receber e-mails sobre esse grupo |
 
-| UC03 | Participação de grupos |
-| --- | --- |
-| Resumo | Usuário (Ex-Aluno) poderá fazer parte de grupos específicos de email. |
-| Atores | Usuário cadastrado |
-| Pré-Condições |Usuário deve ter uma conta no ECI-Alumni e estar logado. | 
-| Fluxo Principal |<ol><li>Usuário entra no ECI-Alumni</li><li>Usuário vai na aba de Grupos</li><li>Usuário clica em um dos grupos existentes</li><li>Usuário se inscreve no grupo **[A1]**</li><li>Usuário confirma que quer fazer parte do grupo</li></ol>|
-| Fluxos Alternativos | **[A1] Não confirmação da inscrição**<ol><li>Usuário não confirma que quer fazer parte do grupo</li><li>Usuário é redirecionado para tela de Grupos sem ter sido inscrito em nenhum grupo.</li></ol> |
-| Fluxo de Exceção | |
-| Pós-Condições |Usuário fará parte de um grupo, passando a receber e-mails sobre esse grupo |
-
-| UC05 | Envio de mensagem no grupo |
+| UC04 | Envio de mensagem no grupo |
 | --- | --- |
 | Resumo | Usuário (Ex-Aluno) envia uma mensagem para o grupo que está participando. |
 | Atores | Usuário cadastrado |
@@ -59,6 +49,16 @@
 | Fluxo Principal |<ol><li></li></ol>|
 | Fluxo de Exceção | |
 | Pós-Condições |Envio da mensagem para os demais participantes do grupo.|
+
+| UC05 | Postagem de Ex-Aluno no Mural |
+| --- | --- |
+| Resumo | Usuário (Ex-Aluno) faz uma postagem no Mural do ECI Alumni. |
+| Atores | Usuário cadastrado |
+| Pré-Condições |Usuário deve ter uma conta no ECI-Alumni e estar logado.|
+| Fluxo Principal |<ol><li> Usuário entra no ECI-Alumni</li><li>Usuário vai na aba de Mural</li><li>Usuário clica em "Nova Postagem" **[A1]**</li><li>Usuário escreve uma nova postagem **[A1]**</li><li>Usuário salva nova postagem</li></ol> |
+| Fluxos Alternativos |**[A1] Cancelar postagem**<ol><li>Usuário cancela nova postagem</li><li>Postagem é deletada e usuário volta para o Mural</li></ol>  |
+| Fluxo de Exceção | |
+| Pós-Condições |Uma nova postagem no Mural deve estar registrada. |
 
 | UC06 | Visualização de postagens no Mural |
 | --- | --- |
