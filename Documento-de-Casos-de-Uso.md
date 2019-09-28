@@ -1,177 +1,77 @@
-## Caso de Uso 1
+# <h1 align='center'> Documento de Casos de Uso</h1>
+
+
+** **
+### Índice
+- **[Casos de Uso](#casos-de-uso)**
+- **[Mensagens](#mensagens)**
+
+** **
+### Casos de Uso
+
+| UC01 | Cadastro de novo Usuário |
+| --- | --- |
+| Resumo | Ex-Aluno se cadastra no ECI-Alumni como um novo usuário |
+| Atores | Ex-Alunos não cadastrados no ECI-Alumni |
+| Pré-Condições | <ol><li>Usuário não pode ter sido cadastrado anteriormente no ECI-Alumni</li><li>Usuário precisa ser um EX-Aluno formado do curso de Engenharia de Computação e Informação</li></ol> |
+| Fluxo Principal |<ol><li>Usuário ainda não cadastrado entra no ECI-Alumni</li><li>Usuário inicia uma nova inscrição **[A1]**</li><li>Usuário preenche o formulário com os dados pessoais **[A1]**</li><li>Usuário preenche o formulário com os dados profissionais **[A1]**</li><li>Usuário envia documento comprovando vínculo com ECI e comprovando que é Ex-Aluno **[A1]**</li><li>Usuário confirma a inscrição **[A2]**</li></ol>|
+| Fluxos Alternativos |**[A1] Cancelar cadastro**<ol><li>Usuário seleciona a opção de cancelar a inscrição</li><li>Usuário é redirecionado para a tela inicial do ECI-Alumni sem ter efetuado o cadastro</li></ol>**[A2] Email já cadastrado no sistema**<ol><li>O Sistema invalida as informações</li><li>O sistema exibe a mensagem de erro **[[MSG3]](#mensagens)** </li><li>O sistema retorna para o passo 1 do fluxo principal</li></ol>|
+| Fluxo de Exceção | <ol><li>Após o passo do fluxo principal, usuário recebe um aviso que a inscrição não foi efetuado por algum problema do servidos e usuário volta para a tela inicial do ECI-Alumni</li></ol> |
+| Pós-Condições ||
+
+| UC02 | Autenticar usuário |
+| --- | --- |
+| Resumo | Autenticar um usuário no sistema |
+| Atores | Usuário não autenticado | 
+| Pré-Condições | |
+| Fluxo Principal |<ol><li>O usuário informa o nome de usuário e a senha </li><li>O sistema valida as informações  **[A1][A2]** </li> <li>O sistema autentica o usuário</li><li>O usuário entra no site </li> </ol>|
+| Fluxos Alternativos | **[A1]Nome de usuário inválido** <ol><li>O sistema invalida a autenticação</li><li>O sistema informa o erro utilizando a mensagem de erro **[[MSG01]](#mensagens)**</li> <li>O sistema redireciona o usuário para pagina de login</li> </ol>**[A2]Senha inválida**<ol><li>O sistema invalida a autenticação</li> <li>O sistema informa o erro utilizando a mensagem de erro **[[MSG02]](#mensagens)**</li> <li>O sistema redireciona o usuário para pagina de login</li></ol> |
+| Fluxo de Exceção | |
+| Pós-Condições | |
+
+
+
+| UC03 | Participação de grupos |
+| --- | --- |
+| Resumo | Usuário (Ex-Aluno) poderá fazer parte de grupos específicos de email. |
+| Atores | Usuário cadastrado |
+| Pré-Condições |Usuário deve ter uma conta no ECI-Alumni e estar logado. | 
+| Fluxo Principal |<ol><li>Usuário entra no ECI-Alumni</li><li>Usuário vai na aba de Grupos</li><li>Usuário clica em um dos grupos existentes</li><li>Usuário se inscreve no grupo **[A1]**</li><li>Usuário confirma que quer fazer parte do grupo</li></ol>|
+| Fluxos Alternativos | **[A1] Não confirmação da inscrição**<ol><li>Usuário não confirma que quer fazer parte do grupo</li><li>Usuário é redirecionado para tela de Grupos sem ter sido inscrito em nenhum grupo.</li></ol> |
+| Fluxo de Exceção | |
+| Pós-Condições |Usuário fará parte de um grupo, passando a receber e-mails sobre esse grupo |
+
+| UC04 | Postagem de Ex-Aluno |
+| --- | --- |
+| Resumo | Usuário (Ex-Aluno) faz uma postagem no Mural do ECI Alumni. |
+| Atores | Usuário cadastrado |
+| Pré-Condições |Usuário deve ter uma conta no ECI-Alumni e estar logado.|
+| Fluxo Principal |<ol><li> Usuário entra no ECI-Alumni</li><li>Usuário vai na aba de Mural</li><li>Usuário clica em "Nova Postagem" **[A1]**</li><li>Usuário escreve uma nova postagem **[A1]**</li><li>Usuário salva nova postagem</li></ol> |
+| Fluxos Alternativos |**[A1] Cancelar postagem**<ol><li>Usuário cancela nova postagem</li><li>Postagem é deletada e usuário volta para o Mural</li></ol>  |
+| Fluxo de Exceção | |
+| Pós-Condições |Uma nova postagem no Mural deve estar registrada. |
+
+| UC05 | Visualização de postagens no Mural |
+| --- | --- |
+| Resumo | Usuário (seja Ex-Aluno ou não) entra no ECI_Alumni e visualiza as postagens do Mural. |
+| Atores | Usuário cadastrado e autenticado. |
+| Pré-Condições | Ator ter concluído o fluxo principal do UC04 - Visualizar informações de um tanque |
+| Fluxo Principal |<ol><li>Usuário entra no ECI-Alumni</li><li>Usuário clica na aba de Mural</li><li>Usuário visualiza as postagens existentes</li> </ol>|
+| Fluxos Alternativos | |
+| Fluxo de Exceção |  |
+| Pós-Condições |  |
+
+
+** **
+### Mensagens
+| **Código** | **Descrição da Mensagem** |
+| --- | --- |
+| MSG01 | Usuário inválido |
+| MSG02 | Senha inválida |
+| MSG03 | Email informado já consta no sistema |
 
-1. **Nome do Caso de Uso**
 
-    Cadastro de novo Usuário
 
-2. **Resumo**
 
-    Ex-Aluno se cadastra no ECI-Alumni como um novo usuário
 
-3. **Atores**
 
-    Ex-Alunos não cadastrados no ECI-Alumni
-
-4. **Pré-condições**
-
-    * Usuário não pode ter sido cadastrado anteriormente no ECI-Alumni
-    * Usuário precisa ser um EX-Aluno formado do curso de Engenharia de Computação e Informação
-
-5. **Pós-condições**
-
-    Usuário não poderá efetuar um novo cadastro ao ter efetuado o cadastro
-
-6. **Fluxo**
-
-    >6.1. **Básico**
-
-        1. Usuário ainda não cadastrado entra no ECI-Alumni
-        2. Usuário inicia uma nova inscrição [A1]
-        3. Usuário preenche o formulário com os dados pessoais [A1]
-        4. Usuário preenche o formulário com os dados profissionais [A1]
-        5. Usuário envia documento comprovando vínculo com ECI e comprovando que é Ex-Aluno [A1]
-        6. Usuário confirma a inscrição
-
-    >6.2. **Alternativo**
-
-        1. [A1] Cancelar inscrição
-          1. Usuário seleciona a opção de cancelar a inscrição
-          2. Usuário é redirecionado para a tela inicial do ECI-Alumni sem ter efetuado o cadastro
-
-    >6.3. **Exceção**
-
-        1. Usuário ainda não cadastrado entra no ECI-Alumni
-        2. Usuário inicia uma nova inscrição
-        3. Usuário preenche o formulário com os dados pessoais
-        4. Usuário preenche o formulário com os dados profissionais
-        5. Usuário envia documento comprovando vínculo com ECI e comprovando que é Ex-Aluno
-        6. Usuário confirma a inscrição
-        7. Usuário recebe um aviso que a inscrição não foi efetuado por algum problema do servidos e usuário volta para a tela inicial do ECI-Alumni
-
-
-## Caso de Uso 2
-
-1. **Nome do caso de uso**
-
-    Participação de grupos
-
-2. **Resumo**
-
-    Usuário (Ex-Aluno) poderá fazer parte de grupos específicos de email.
-
-3. **Atores**
-
-    Ex-Aluno
-
-4. **Pré-condições**
-
-    Usuário deve ter uma conta no ECI-Alumni e estar logado.
-
-5. **Pós-condições**
-
-    Usuário fará parte de um grupo, passando a receber e-mails sobre esse grupo
-
-6. **Fluxo**
-
-    >6.1. **Básico**
-
-        1. Usuário entra no ECI-Alumni
-        2. Usuário vai na aba de Grupos
-        3. Usuário clica em um dos grupos existentes
-        4. Usuário se inscreve no grupo [A1]
-        5. Usuário confirma que quer fazer parte do grupo
-
-    >6.2. **Alternativo**
-
-        1. [A1] Não confirmação da inscrição
-          1. Usuário não confirma que quer fazer parte do grupo
-          2. Usuário é redirecionado para tela de Grupos sem ter sido inscrito em nenhum grupo.
-
-    >6.3. **Exceção**
-
-        1. Usuário entra no ECI-Alumni
-        2. Usuário vai na aba de Grupos
-        3. Usuário clica em um dos grupos existentes
-        4. Usuário se inscreve no grupo
-        5. Usuário confirma que quer fazer parte do grupo
-        6. Usuário recebe um erro informando que não foi possível concluir a requisição por algum erro no sistema
-
-
-## Caso de Uso 3
-
-1. **Nome do caso de uso**
-
-    Postagem de Ex-Aluno
-
-2. **Resumo**
-
-    Usuário (Ex-Aluno) faz uma postagem no Mural do ECI Alumni.
-
-3. **Atores**
-
-    Ex-Aluno
-
-4. **Pré-condições**
-
-    Usuário deve ter uma conta no ECI-Alumni e estar logado.
-
-5. **Pós-condições**
-
-    Uma nova postagem no Mural deve estar registrada.
-
-6. **Fluxo**
-
-    >6.1. **Básico**
-
-        1. Usuário entra no ECI-Alumni
-        2. Usuário vai na aba de Mural
-        3. Usuário clica em "Nova Postagem" [A1]
-        4. Usuário escreve uma nova postagem [A1]
-        5. Usuário salva nova postagem
-
-    >6.2. **Alternativo**
-
-        1. [A1] Cancelar postagem
-          1. Usuário cancela nova postagem
-          2. Postagem é deletada e usuário volta para o Mural
-
-    >6.3. **Exceção**
-
-        1. Usuário entra no ECI-Alumni
-        2. Usuário vai na aba de Mural
-        3. Usuário clica em "Nova Postagem"
-        4. Usuário escreve uma nova postagem
-        5. Usuário salva nova postagem
-        6. Usuário recebe um erro informando que não possível salvar a postagem por algum erro no sistema
-
-
-
-## Caso de Uso 4
-
-1. **Nome do Caso de Uso**
-
-    Visualização de postagens no Mural
-
-2. **Resumo**
-
-    Usuário (seja Ex-Aluno ou não) entra no ECI_Alumni e visualiza as postagens do Mural.
-
-3. **Atores**
-
-    Ex-Alunos, alunos atuais ou qualquer pessoa com acesso a internet.
-
-4. **Pré-condições**
-
-    Não existem pré-condições.
-
-5. **Pós-condições**
-
-    Não existem pós-condições.
-
-6. **Fluxo**
-
-    >6.1. **Básico**
-
-        1. Usuário entra no ECI-Alumni
-        2. Usuário clica na aba de Mural
-        3. Usuário visualiza as postagens existentes
