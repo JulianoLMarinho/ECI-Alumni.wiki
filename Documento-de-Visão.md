@@ -26,4 +26,4 @@
     O portal será composto por dois tipos de usuários: alunos e ex alunos de ECI, onde os ex alunos serão os responsáveis por movimentar as informações do site e os alunos atuais poderão ver as atividades dos ex alunos e entrar em contato com os mesmos.
  ___
 
- `Os Requisitos ainda estão sendo avaliados pela equipe.`
+ `Os Requisitos ainda estão sendo avaliados pela equipe:`[Requisitos do Sistema](https://github.com/JulianoLMarinho/ECI-Alumni/wiki/Requisitos) 
