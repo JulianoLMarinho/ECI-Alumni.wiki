@@ -6,7 +6,8 @@
 ## Artefatos
 1. [Primeiro Esboço da Ideia](esboco_eci_alumni2.jpg)
 2. [Documento de Visão](Documento-de-Visão)
-3. [Documento de Casos de Uso](Documento-de-Casos-de-Uso)
+3. [Requisitos do Sistema](Requisitos)
+4. [Documento de Casos de Uso](Documento-de-Casos-de-Uso)
 
 ## Relatórios de reunião
 1. [Reunião - 20 de Setembro](https://github.com/JulianoLMarinho/ECI-Alumni/wiki/Relat%C3%B3rio-de-Reuni%C3%A3o-20-de-Setembro)
