@@ -8,6 +8,7 @@
 2. [Documento de Visão](Documento-de-Visão)
 3. [Requisitos do Sistema](Requisitos)
 4. [Documento de Casos de Uso](Documento-de-Casos-de-Uso)
+5. [Diagrama de Classes para o Banco de Dados](Diagrama-de-Classes)
 
 ## Relatórios de reunião
 1. [Reunião - 20 de Setembro](https://github.com/JulianoLMarinho/ECI-Alumni/wiki/Relat%C3%B3rio-de-Reuni%C3%A3o-20-de-Setembro)
