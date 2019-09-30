@@ -1,0 +1,7 @@
+# Qualidade de Software - Relatório de Reunião
+## Andamento do projeto
+A reunião foi feita no dia 29 de Setembro de 2019, online, através do _google meet_ e _whatsapp_. Participaram da reunião pelo google meet os integrantes: Anna Gabrielle e Juliano Marinho, e pelo whatsapp (por texto) Jonathan Alcantara, por motivo de instabilidade na internet.   
+Nesta reunião o foco foi finalizar documentações com todos os integrantes opinando e as decisões sobre tecnologia que serão utilizadas. Ao longo da semana as decisões foram feitas através de mensagens pelo _whatsapp_, sendo esta reunião utilizada para a decisão final e a validação dos integrantes para as documentações já feitas.    
+Juliano apresentou os _mockups_ para as páginas do site, e estas foram aprovadas pelos outros integrantes. Conversou-se sobre as regras de negócio e sobre a pesquisa com ex-alunos para verificar quais requisitos poderíamos acrescentar ao sistema. Jonathan ficou responsável por fazer essa verificação do documento.    
+Pela reunião, percebeu-se alguns outros casos de uso que estavam faltando, que serão acrescentados.   
+Quanto às tecnologias, decidiu-se utilizar o Vue.js para o _front-end_, por interesse dos participantes do grupo, tendo como plano reserva a utilização do Angular pois um dos integrantes tem experiência. Para o _back-end_, a decisão ficou em aberto e a discussão sobre será continuada pelo _whatsapp_.  
