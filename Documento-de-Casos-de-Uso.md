@@ -46,7 +46,8 @@
 | Resumo | Usuário (Ex-Aluno) envia uma mensagem para o grupo que está participando. |
 | Atores | Usuário cadastrado |
 | Pré-Condições |Usuário deve estar logado e participando do grupo.|
-| Fluxo Principal |<ol><li></li></ol>|
+| Fluxo Principal |<ol><li>Usuário entra no ECI-Alumni </li><li>Usuário vai na aba de Grupos</li><li>Usuário seleciona a opção de enviar mensagem</li><li>Usuário seleciona grupo no qual faz parte que gostaria de mandar a mensagem**[A1]**</li><li>Usuário escreve a mensagem **[A1]**</li><li>Usuário seleciona a opção de enviar</li></ol>|
+| Fluxos Alternativos | **[A1] Cancelar envio**<ol><li>Usuário cancela o envio da mensagem </li><li>Usuário é redirecionado para a aba de grupos</li></ol>|
 | Fluxo de Exceção | |
 | Pós-Condições |Envio da mensagem para os demais participantes do grupo.|
 
@@ -60,7 +61,18 @@
 | Fluxo de Exceção | |
 | Pós-Condições |Uma nova postagem no Mural deve estar registrada. |
 
-| UC06 | Visualização de postagens no Mural |
+| UC06 | Deletar postagem no Mural |
+| --- | --- |
+| Resumo | Usuário (Ex-Aluno) deleta uma postagem que ele fez no Mural do ECI Alumni. |
+| Atores | Usuário cadastrado |
+| Pré-Condições |Usuário deve ter uma conta no ECI-Alumni e estar logado.|
+| Fluxo Principal |<ol><li> Usuário entra no ECI-Alumni</li><li>Usuário vai na aba de Mural</li><li>Usuário clica em "Deletar"  **[[MSG04]](#mensagens)** </li><li>Usuário confirma que quer deletar a postagem **[A1]**</li><li>Usuário retorna para a página de Mural</li></ol> |
+| Fluxos Alternativos |**[A1] Não confirmar a ação**<ol><li>Usuário não confirma que quer deletar</li><li>Usuário é redirecionado para a página do Mural</li></ol>  |
+| Fluxo de Exceção | |
+| Pós-Condições |A postagem não aparece mais no mural. |
+
+
+| UC07 | Visualização de postagens no Mural |
 | --- | --- |
 | Resumo | Usuário (seja Ex-Aluno ou não) entra no ECI_Alumni e visualiza as postagens do Mural. |
 | Atores | Usuário cadastrado e autenticado. |
