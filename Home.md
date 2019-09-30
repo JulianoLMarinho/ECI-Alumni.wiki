@@ -7,7 +7,7 @@
 1.[Primeiro Esboço da Ideia](esboco_eci_alumni2.jpg)  
 2.[Documento de Visão](Documento-de-Visão)  
 3.[Requisitos do Sistema](Requisitos)  
-4.[Regras de Negócio](Regras de Negócio)  
+4.[Regras de Negócio](Regras-de-Negócio)  
 5.[Documento de Casos de Uso](Documento-de-Casos-de-Uso)  
 6.[Diagrama de Classes para o Banco de Dados](Diagrama-de-Classes)  
 
