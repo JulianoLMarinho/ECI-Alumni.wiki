@@ -4,11 +4,12 @@
 
 
 ## Artefatos
-1. [Primeiro Esboço da Ideia](esboco_eci_alumni2.jpg)
-2. [Documento de Visão](Documento-de-Visão)
-3. [Requisitos do Sistema](Requisitos)
-4. [Documento de Casos de Uso](Documento-de-Casos-de-Uso)
-5. [Diagrama de Classes para o Banco de Dados](Diagrama-de-Classes)
+<ol><li>[Primeiro Esboço da Ideia](esboco_eci_alumni2.jpg)</li>
+<li>[Documento de Visão](Documento-de-Visão)</li>
+<li>[Requisitos do Sistema](Requisitos)</li>
+<li>[Regras de Negócio](Regras de Negócio)</li>
+<li>[Documento de Casos de Uso](Documento-de-Casos-de-Uso)</li>
+<li>[Diagrama de Classes para o Banco de Dados](Diagrama-de-Classes)</li></ol>
 
 ## Relatórios de reunião
 1. [Reunião - 20 de Setembro](https://github.com/JulianoLMarinho/ECI-Alumni/wiki/Relat%C3%B3rio-de-Reuni%C3%A3o-20-de-Setembro)
