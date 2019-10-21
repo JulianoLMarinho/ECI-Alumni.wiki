@@ -15,3 +15,6 @@
 ## Relatórios de reunião
 1. [Reunião - 20 de Setembro](https://github.com/JulianoLMarinho/ECI-Alumni/wiki/Relat%C3%B3rio-de-Reuni%C3%A3o-20-de-Setembro)  
 2. [Reunião - 29 de Setembro](Relatório-de-Reunião-29-de-Setembro)
+
+##Inspeção
+1.   [Inspeção dos Casos de Uso da Primeira Iteração](https://github.com/JulianoLMarinho/ECI-Alumni/wiki/Inspe%C3%A7%C3%A3o-dos-Casos-de-Uso-da-Primeira-Itera%C3%A7%C3%A3o)
