@@ -1,5 +1,5 @@
 ** **
-### Inspeção Caso de Uso
+### Inspeção Caso de Uso da Primeira Iteração
 | **Questão** | **Regra** | **Impacto** |
 | --- | --- |--- |
 | 1. A descrição de caso de uso é a de um caso de uso representado no diagrama? | 1.1 |  |
