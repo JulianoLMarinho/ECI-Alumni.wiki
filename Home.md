@@ -17,4 +17,4 @@
 2. [Reunião - 29 de Setembro](Relatório-de-Reunião-29-de-Setembro)
 
 ## Inspeção
-1.   [Inspeção dos Casos de Uso da Primeira Iteração](https://github.com/JulianoLMarinho/ECI-Alumni/wiki/Inspe%C3%A7%C3%A3o-dos-Casos-de-Uso-da-Primeira-Itera%C3%A7%C3%A3o)
+1.   [Inspeção dos Casos de Uso](https://github.com/JulianoLMarinho/ECI-Alumni/wiki/Inspe%C3%A7%C3%A3o-dos-Casos-de-Uso)
