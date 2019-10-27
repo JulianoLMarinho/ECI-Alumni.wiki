@@ -9,6 +9,7 @@
 3. [Requisitos do Sistema](Requisitos)  
 4. [Regras de Negócio](Regras-de-Negócio)  
 5. [Documento de Casos de Uso](Documento-de-Casos-de-Uso)  
+6. [Diagrama de Casos de Uso](Diagrama-de-Casos-de-Uso)
 6. [Diagrama de Classes para o Banco de Dados](Diagrama-de-Classes)
 7. [Esboço de Telas](Esboço-de-Telas)  
 
