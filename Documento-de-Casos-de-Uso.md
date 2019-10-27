@@ -11,7 +11,7 @@
 
 | UC01 | Cadastro de novo Usuário |
 | --- | --- |
-| Resumo | Ex-Aluno se cadastra no ECI-Alumni como um novo usuário |
+| Resumo | Usuário se cadastra no ECI-Alumni como um novo usuário |
 | Atores | Usuário não autenticado |
 | Pré-Condições | <ol><li>Usuário não pode ter sido cadastrado anteriormente no ECI-Alumni</li><li>Usuário precisa ser um EX-Aluno formado do curso de Engenharia de Computação e Informação</li></ol> |
 | Fluxo Principal |<ol><li>Usuário ainda não cadastrado entra no ECI-Alumni</li><li>Usuário inicia uma nova inscrição **[A1]**</li><li>Usuário preenche o formulário com os dados pessoais **[A1]**</li><li>Usuário preenche o formulário com os dados profissionais **[A1]**</li><li>Usuário envia documento comprovando vínculo com ECI e comprovando que é Ex-Aluno **[A1]**</li><li>Usuário confirma a inscrição **[A2]**</li></ol>|
@@ -33,7 +33,7 @@
 
 | UC03 | Participação de grupos |
 | --- | --- |
-| Resumo | Usuário (Ex-Aluno) poderá fazer parte de grupos específicos de email. |
+| Resumo | Usuário poderá fazer parte de grupos específicos de email. |
 | Atores | Usuário autenticado |
 | Pré-Condições || 
 | Fluxo Principal |<ol><li>Usuário entra no ECI-Alumni</li><li>Usuário vai na aba de Grupos</li><li>Usuário seleciona um dos grupos existentes</li><li>Usuário se inscreve no grupo **[A1]**</li><li>Usuário confirma que quer fazer parte do grupo</li></ol>|
@@ -43,7 +43,7 @@
 
 | UC04 | Envio de mensagem no grupo |
 | --- | --- |
-| Resumo | Usuário (Ex-Aluno) envia uma mensagem para o grupo que está participando. |
+| Resumo | Usuário envia uma mensagem para o grupo que está participando. |
 | Atores | Usuário autenticado |
 | Pré-Condições |Usuário deve estar logado e participando do grupo.|
 | Fluxo Principal |<ol><li>Usuário entra no ECI-Alumni </li><li>Usuário vai na aba de Grupos</li><li>Usuário seleciona a opção de enviar mensagem</li><li>Usuário seleciona grupo no qual faz parte que gostaria de mandar a mensagem **[A1]**</li><li>Usuário escreve a mensagem **[A1]**</li><li>Usuário seleciona a opção de enviar</li></ol>|
@@ -53,7 +53,7 @@
 
 | UC05 | Postagem de Ex-Aluno no Mural |
 | --- | --- |
-| Resumo | Usuário (Ex-Aluno) faz uma postagem no Mural do ECI Alumni. |
+| Resumo | Usuário faz uma postagem no Mural do ECI Alumni. |
 | Atores | Usuário autenticado |
 | Pré-Condições |Usuário deve ter uma conta no ECI-Alumni e estar logado.|
 | Fluxo Principal |<ol><li> Usuário entra no ECI-Alumni</li><li>Usuário vai na aba de Mural</li><li>Usuário seleciona a opção de "Nova Postagem" **[A1]**</li><li>Usuário escreve uma nova postagem **[A1]**</li><li>Usuário salva nova postagem</li></ol> |
@@ -63,7 +63,7 @@
 
 | UC06 | Deletar postagem no Mural |
 | --- | --- |
-| Resumo | Usuário (Ex-Aluno) deleta uma postagem que ele fez no Mural do ECI Alumni. |
+| Resumo | Usuário deleta uma postagem que ele fez no Mural do ECI Alumni. |
 | Atores | Usuário autenticado |
 | Pré-Condições |Usuário deve ter uma conta no ECI-Alumni e estar logado.|
 | Fluxo Principal |<ol><li> Usuário entra no ECI-Alumni</li><li>Usuário vai na aba de Mural</li><li>Usuário seleciona a opção de "Deletar"  **[[MSG04]](#mensagens)** </li><li>Usuário confirma que quer deletar a postagem **[A1]**</li><li>Usuário retorna para a página de Mural</li></ol> |
@@ -74,7 +74,7 @@
 
 | UC07 | Visualização de postagens no Mural |
 | --- | --- |
-| Resumo | Usuário (seja Ex-Aluno ou não) entra no ECI_Alumni e visualiza as postagens do Mural. |
+| Resumo | Usuário entra no ECI_Alumni e visualiza as postagens do Mural. |
 | Atores | Usuário autenticado e Usuário não autenticado|
 | Pré-Condições | |
 | Fluxo Principal |<ol><li>Usuário entra no ECI-Alumni</li><li>Usuário seleciona a aba de Mural</li><li>Usuário visualiza as postagens existentes</li> </ol>|
@@ -90,7 +90,7 @@
 | Fluxo Principal |<ol><li>Usuário seleciona a opção de sair do site</li><li>Usuário é redirecionado para a página inicial</li> </ol>|
 | Fluxos Alternativos | |
 | Fluxo de Exceção |  |
-| Pós-Condições |  |
+| Pós-Condições | Usuário não autenticado |
 
 | UC09 | Editar Perfil |
 | --- | --- |
@@ -108,7 +108,7 @@
 | Atores | Usuário autenticado e Usuário não autenticado|
 | Pré-Condições |  |
 | Fluxo Principal |<ol><li>Usuário seleciona a aba de Alunos</li><li>Usuário informa o nome do aluno que está procurando para o sistema</li> <li>Sistema retorna o usuário procurado **[A1]**</li> </ol>|
-| Fluxos Alternativos |**[A1] Aluno não existe ** <ol><li>Sistema não retorna nada</li></ol> |
+| Fluxos Alternativos |**[A1] Aluno não existe** <ol><li>Sistema não retorna nada</li></ol> |
 | Fluxo de Exceção |  |
 | Pós-Condições |  |
 
