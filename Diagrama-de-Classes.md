@@ -1,3 +1,3 @@
 # Diagrama de Classes
 
-![Diagrama de Classes](DiagramaClasse.svg)
+![Diagrama de Classes](DiagramaClasses2.svg)

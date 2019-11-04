@@ -10,8 +10,9 @@
 4. [Regras de Negócio](Regras-de-Negócio)  
 5. [Documento de Casos de Uso](Documento-de-Casos-de-Uso)  
 6. [Diagrama de Casos de Uso](Diagrama-de-Casos-de-Uso)
-6. [Diagrama de Classes para o Banco de Dados](Diagrama-de-Classes)
-7. [Esboço de Telas](Esboço-de-Telas)  
+7. [Diagrama de Relacionamento](Diagrama-de-Relacionamento)
+8. [Esboço de Telas](Esboço-de-Telas)  
+9. [Diagrama de Classe](Diagrama-de-Classes)
 
 ## Relatórios de reunião
 1. [Reunião - 20 de Setembro](https://github.com/JulianoLMarinho/ECI-Alumni/wiki/Relat%C3%B3rio-de-Reuni%C3%A3o-20-de-Setembro)  
