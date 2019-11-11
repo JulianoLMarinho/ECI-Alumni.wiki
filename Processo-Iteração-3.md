@@ -1,0 +1,15 @@
+** **
+### Processo Iteração 3
+
+| **Nome da atividade** |**Operação** | **Nome da Tarefa** |
+| --- | --- | --- |
+|Implement Requirement | split/detail  | Fluxo no BackEnd - Assinatura de Grupos |
+|Implement Requirement | split/detail | Fluxo no BackEnd - Mural de Notícias|
+| Implement Requirement | split/detail  | CD/CI em Cloud Pública (Opcional) |
+| Implement Requirement | split/detail  | Integração front/back página de Grupos |
+| Implement Requirement | split/detail | Integração front/back página de Perfil |
+| Implement Requirement | split/detail | Integração front/back página de Alunos |
+| Implement Requirement | split/detail | Integração front/back página de mural |
+| Implement Requirement | split/detail | Integração front/back página de login |
+| Define TestCase | link | Análise de testes que serão feitos |
+| Implement Requirement | split/detail | Fluxo no BackEnd - Serviço de E-mail |
