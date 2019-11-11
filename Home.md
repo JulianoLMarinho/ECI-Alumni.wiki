@@ -20,3 +20,6 @@
 
 ## Inspeção
 1.   [Inspeção dos Casos de Uso](https://github.com/JulianoLMarinho/ECI-Alumni/wiki/Inspe%C3%A7%C3%A3o-dos-Casos-de-Uso)
+
+## Processo
+1.    [Processo da Iteração 2](https://github.com/JulianoLMarinho/ECI-Alumni/wiki/Processo-Itera%C3%A7%C3%A3o-2)
