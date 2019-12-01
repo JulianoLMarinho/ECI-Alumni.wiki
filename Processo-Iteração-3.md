@@ -11,7 +11,7 @@
 | Implement Requirement | split/detail | Integração front/back página de Alunos |
 | Implement Requirement | split/detail | Integração front/back página de mural |
 | Implement Requirement | split/detail | Integração front/back página de login |
-| Implement Requirement | split/detail | Cadastro de Usuário |
+| Implement Requirement | split/detail | Cadastro de Usuário integração front/back |
 | Define TestCase | link | Análise de testes que serão feitos |
 | Implement Requirement | split/detail | Fluxo no BackEnd - Serviço de E-mail |
 | - | add | Relatório de conformidade com MPS Nível F/G |
