@@ -28,3 +28,7 @@
 ## Processo
 1.    [Processo da Iteração 2](https://github.com/JulianoLMarinho/ECI-Alumni/wiki/Processo-Itera%C3%A7%C3%A3o-2)
 2.    [Processo da Iteração 3](https://github.com/JulianoLMarinho/ECI-Alumni/wiki/Processo-Itera%C3%A7%C3%A3o-3)
+
+## Sonarqube
+
+## Apresentações
