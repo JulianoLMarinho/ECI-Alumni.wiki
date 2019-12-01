@@ -13,3 +13,4 @@
 | Implement Requirement | split/detail | Integração front/back página de login |
 | Define TestCase | link | Análise de testes que serão feitos |
 | Implement Requirement | split/detail | Fluxo no BackEnd - Serviço de E-mail |
+| - | add | Relatório de conformidade com MPS Nível F/G |
