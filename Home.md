@@ -31,9 +31,7 @@
 
 ## Sonarqube
 ### Da iteração 2
-![Sonaqube iteração 2 - imagem 1](https://drive.google.com/file/d/15fzD_RJ7J9J7620MIkVwYF_Hae-6T9Cc/view?usp=sharing)
-
-![Sonaqube iteração 2 - imagem 2](https://drive.google.com/file/d/1yUUaELwpjr9jdcX2eoqqxnv2P5tsR7S7/view?usp=sharing)
+[Iteração 2 SonarQube](https://github.com/JulianoLMarinho/ECI-Alumni/wiki/Itera%C3%A7%C3%A3o-2---SonarQube)
 __
 ### Da iteração 3
 
