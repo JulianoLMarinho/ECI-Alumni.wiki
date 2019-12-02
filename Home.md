@@ -31,9 +31,9 @@
 
 ## Sonarqube
 ### Da iteração 2
-[Iteração 2 SonarQube](https://github.com/JulianoLMarinho/ECI-Alumni/wiki/Itera%C3%A7%C3%A3o-2---SonarQube)
-__
+* [Iteração 2 SonarQube](https://github.com/JulianoLMarinho/ECI-Alumni/wiki/Itera%C3%A7%C3%A3o-2---SonarQube)
 ### Da iteração 3
+* [Iteração 3 SonarQube](Iteração-3---SonarQube)
 
 ## Apresentações
 1.   [Apresentação 1](https://drive.google.com/open?id=1uAEP2yUOgQ1R72-Z608eKVjhsVkJG2btQGC2bD6yGMc)
