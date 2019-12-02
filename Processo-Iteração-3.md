@@ -15,4 +15,9 @@
 | Implement Requirement | split/detail | Cadastro de Usuário integração front/back |
 | Define TestCase | link | Análise de testes que serão feitos |
 | Implement Requirement | split/detail | Fluxo no BackEnd - Serviço de E-mail |
+| Create Unit Test | remove | - |
+| Run Unit Test | remove| - |
+| Define Test Case |  |  |
+| Run Test Case |  |  |
+| Run Integration Test |  |  |
 | - | add | Relatório de conformidade com MPS Nível F/G |
